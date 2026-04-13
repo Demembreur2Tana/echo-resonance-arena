@@ -144,35 +144,35 @@ export default class MenuScene extends Phaser.Scene {
       fontSize: '94px',
       fontFamily: FONTS.TITLE,
       color: '#f7fbff',
-      stroke: '#051019',
+      stroke: '#020504',
       strokeThickness: 6,
     });
 
-    this.add.text(left + 6, 154, 'Resonance Arena', {
+    this.add.text(left + 6, 154, 'Protocol', {
       fontSize: '30px',
       fontFamily: FONTS.TITLE,
-      color: '#ffd98b',
+      color: '#ffbb30',
       fontStyle: 'italic',
     });
 
-    this.add.text(left, 220, 'A luminous tactical ritual where every spell leaves an Echo that returns on your next turn.', {
+    this.add.text(left, 220, 'A tactical machine arena where every action stores a Protocol — executed automatically next cycle.', {
       fontSize: '20px',
       fontFamily: FONTS.UI,
-      color: '#c7dfef',
+      color: '#aad8c4',
       wordWrap: { width: 310 },
       lineSpacing: 6,
     });
 
-    this.add.text(left, 320, 'Cast. Reposition. Survive the aftershock.', {
+    this.add.text(left, 326, 'Program. Reposition. Execute.', {
       fontSize: '17px',
       fontFamily: FONTS.UI,
-      color: '#92c7e3',
+      color: '#66ddaa',
     });
 
     this.add.text(left, 356, 'Best score', {
       fontSize: '12px',
       fontFamily: FONTS.UI,
-      color: '#9cc3d9',
+      color: '#88ccaa',
       letterSpacing: 2,
     });
 
@@ -182,10 +182,10 @@ export default class MenuScene extends Phaser.Scene {
       color: '#ffffff',
     });
 
-    this.add.text(left, 432, 'Click to move. Keys 1-4 to cast. Enter to end turn.', {
+    this.add.text(left, 432, 'Click to move. Keys 1-4 for protocols. Enter to end cycle.', {
       fontSize: '13px',
       fontFamily: FONTS.UI,
-      color: '#88aec6',
+      color: '#66aa88',
     });
   }
 
@@ -204,7 +204,7 @@ export default class MenuScene extends Phaser.Scene {
 
     this.add.rectangle(x, y - 18, 216, 10, 0xffffff, 0.04).setDepth(21);
 
-    const label = this.add.text(x, y - 4, 'ENTER THE ARENA', {
+    const label = this.add.text(x, y - 4, 'BOOT SEQUENCE', {
       fontSize: '28px',
       fontFamily: FONTS.TITLE,
       color: '#f9fbff',
@@ -212,7 +212,7 @@ export default class MenuScene extends Phaser.Scene {
       strokeThickness: 4,
     }).setOrigin(0.5).setDepth(22);
 
-    const hint = this.add.text(x, y + 16, 'Press Enter or click to begin', {
+    const hint = this.add.text(x, y + 16, 'Press Enter or click to initialise', {
       fontSize: '12px',
       fontFamily: FONTS.UI,
       color: '#9dc3d9',

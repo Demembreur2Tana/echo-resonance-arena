@@ -22,8 +22,8 @@ export interface Spell {
 
 export const PLAYER_SPELLS: Spell[] = [
   {
-    id: 'strike',
-    name: 'Strike',
+    id: 'arc_discharge',
+    name: 'Arc Discharge',
     desc: '8-12 dmg | Range 1-3',
     paCost: 1,
     minRange: 1,
@@ -34,9 +34,9 @@ export const PLAYER_SPELLS: Spell[] = [
     targetSelf: false,
   },
   {
-    id: 'overload',
-    name: 'Overload',
-    desc: '20-28 dmg | Range 2-5 | Cooldown 2',
+    id: 'overclock',
+    name: 'Overclock Burst',
+    desc: '20-28 dmg | Range 2-5 | CD 2',
     paCost: 3,
     minRange: 2,
     maxRange: 5,
@@ -46,9 +46,9 @@ export const PLAYER_SPELLS: Spell[] = [
     targetSelf: false,
   },
   {
-    id: 'mend',
-    name: 'Mend',
-    desc: '+20-28 HP | Self only',
+    id: 'self_repair',
+    name: 'Self-Repair',
+    desc: '+20-28 HP | Self only | CD 3',
     paCost: 2,
     minRange: 0,
     maxRange: 0,
@@ -58,9 +58,9 @@ export const PLAYER_SPELLS: Spell[] = [
     targetSelf: true,
   },
   {
-    id: 'repulse',
-    name: 'Repulse',
-    desc: '5-8 dmg | Push 2 | Range 1-2',
+    id: 'em_pulse',
+    name: 'EM Pulse',
+    desc: '5-8 dmg | Push 2 | Range 1-2 | CD 1',
     paCost: 2,
     minRange: 1,
     maxRange: 2,
@@ -73,8 +73,8 @@ export const PLAYER_SPELLS: Spell[] = [
 
 export const ENEMY_SPELLS: Record<string, Spell> = {
   melee: {
-    id: 'raider_swipe',
-    name: 'Swipe',
+    id: 'drone_slash',
+    name: 'Blade Strike',
     desc: '10-15 dmg | Range 1',
     paCost: 2,
     minRange: 1,
@@ -85,8 +85,8 @@ export const ENEMY_SPELLS: Record<string, Spell> = {
     targetSelf: false,
   },
   tir: {
-    id: 'seer_bolt',
-    name: 'Bolt',
+    id: 'laser_bolt',
+    name: 'Laser Bolt',
     desc: '8-12 dmg | Range 2-5',
     paCost: 2,
     minRange: 2,
@@ -97,8 +97,8 @@ export const ENEMY_SPELLS: Record<string, Spell> = {
     targetSelf: false,
   },
   ecrasement: {
-    id: 'colossus_crush',
-    name: 'Crush',
+    id: 'siege_crush',
+    name: 'Siege Crush',
     desc: '18-24 dmg | Range 1',
     paCost: 3,
     minRange: 1,

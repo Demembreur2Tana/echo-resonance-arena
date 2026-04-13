@@ -248,7 +248,7 @@ export class PlayerCharacter extends BaseCharacter {
       [...PLAYER_SPELLS],
       COLORS.GOLD,
     );
-    this.label = 'Guardian';
+    this.label = 'Sentinel';
   }
 }
 

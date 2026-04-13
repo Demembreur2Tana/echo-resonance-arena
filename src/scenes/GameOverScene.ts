@@ -19,8 +19,8 @@ export default class GameOverScene extends Phaser.Scene {
     const accent = win ? COLORS.GOLD : COLORS.CORAL;
     const title = win ? 'VICTORY' : 'DEFEAT';
     const subtitle = win
-      ? 'The choir answers. Every wave is broken.'
-      : 'The signal fades, but the ritual can begin again.';
+      ? 'All hostile units neutralised. Protocols successful.'
+      : 'Hull integrity lost. System can be rebooted.';
 
     this.drawBackdrop(accent, win);
 
@@ -57,7 +57,7 @@ export default class GameOverScene extends Phaser.Scene {
       ease: 'Sine.easeInOut',
     });
 
-    this.add.text(192, 214, 'Run Summary', {
+    this.add.text(192, 214, 'Combat Log', {
       fontSize: '22px',
       fontFamily: FONTS.TITLE,
       color: '#ffffff',
@@ -78,7 +78,7 @@ export default class GameOverScene extends Phaser.Scene {
 
     const waveCard = this.panel(414, 252, 194, 54, COLORS.PANEL_ALT, 0.96, accent);
     waveCard.setDepth(12);
-    this.add.text(432, 266, 'Last wave', {
+    this.add.text(432, 266, 'Last deploy', {
       fontSize: '13px',
       fontFamily: FONTS.UI,
       color: `#${accent.toString(16).padStart(6, '0')}`,
@@ -96,13 +96,13 @@ export default class GameOverScene extends Phaser.Scene {
 
     const recordCard = this.panel(192, 324, 416, 44, COLORS.PANEL_ALT, 0.9, COLORS.GOLD);
     recordCard.setDepth(12);
-    this.add.text(400, 346, isRecord ? 'New record forged in resonance' : `Best score: ${best}`, {
+    this.add.text(400, 346, isRecord ? 'New record — optimal protocol efficiency' : `Best score: ${best}`, {
       fontSize: '16px',
       fontFamily: FONTS.UI,
       color: '#f9edc2',
     }).setOrigin(0.5).setDepth(13);
 
-    const retry = this.makeButton(WIDTH / 2 - 112, 512, 184, 52, 'Play Again', COLORS.ECHO, () => {
+    const retry = this.makeButton(WIDTH / 2 - 112, 512, 184, 52, 'Reboot', COLORS.ECHO, () => {
       this.scene.start('GameScene');
     });
     const menu = this.makeButton(WIDTH / 2 + 112, 512, 184, 52, 'Main Menu', accent, () => {

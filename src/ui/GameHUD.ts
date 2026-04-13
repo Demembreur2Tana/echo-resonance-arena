@@ -137,16 +137,16 @@ export default class GameHUD {
     const left = 24;
     const top = HUD_Y + 18;
 
-    this.scene.add.text(left, top, 'Guardian', {
+    this.scene.add.text(left, top, 'Sentinel MK-7', {
       fontSize: '26px',
       fontFamily: FONTS.TITLE,
       color: '#f8fbff',
     }).setDepth(depth);
 
-    this.scene.add.text(left, top + 24, 'Vitality / Action / Movement', {
+    this.scene.add.text(left, top + 24, 'Hull / Power / Move', {
       fontSize: '11px',
       fontFamily: FONTS.UI,
-      color: '#8eb6cc',
+      color: '#8ecfb6',
     }).setDepth(depth);
 
     this.hpBarBg = this.scene.add.graphics().setDepth(depth);
@@ -159,17 +159,17 @@ export default class GameHUD {
       color: '#ffffff',
     }).setOrigin(0.5).setDepth(depth + 2);
 
-    this.scene.add.text(left, top + 78, 'PA', {
+    this.scene.add.text(left, top + 78, 'PU', {
       fontSize: '12px',
       fontFamily: FONTS.UI,
-      color: '#ffe39a',
+      color: '#ffcc66',
     }).setDepth(depth);
     this.paDots = this.scene.add.graphics().setDepth(depth + 1);
 
-    this.scene.add.text(left, top + 108, 'PM', {
+    this.scene.add.text(left, top + 108, 'MV', {
       fontSize: '12px',
       fontFamily: FONTS.UI,
-      color: '#9edbff',
+      color: '#66ddff',
     }).setDepth(depth);
     this.pmDots = this.scene.add.graphics().setDepth(depth + 1);
 

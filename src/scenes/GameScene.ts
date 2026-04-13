@@ -366,7 +366,7 @@ export default class GameScene extends Phaser.Scene {
       this.hud.setPlayerActive(true);
       this.hud.setSpellSelected(null);
       this.refreshHUD();
-      this.hud.showTurnBanner('Your turn', '#5bc0ff');
+      this.hud.showTurnBanner('Cycle Active', '#3ef5cc');
       this.sfx.turnStart();
       this.computeMoveCells();
     };
@@ -560,7 +560,7 @@ export default class GameScene extends Phaser.Scene {
       this.sfx.itemPickup();
     } else {
       this.echoBonus += 2;
-      this.floatText(pos, 'Echo +2', COLORS.LOOT_ECHO);
+      this.floatText(pos, 'Protocol +2', COLORS.LOOT_ECHO);
       this.sfx.resonanceGain();
     }
 
@@ -850,7 +850,7 @@ export default class GameScene extends Phaser.Scene {
       return;
     }
 
-    this.hud.showTurnBanner('Echoes resonate', '#9af7ff');
+    this.hud.showTurnBanner('Protocols executing', '#00ff88');
 
     let index = 0;
     const step = (): void => {
@@ -1014,7 +1014,7 @@ export default class GameScene extends Phaser.Scene {
     this.player.setSelected(false);
     this.hud.setPlayerActive(false);
     this.hud.setSpellSelected(null);
-    this.hud.showTurnBanner(`Wave ${nextWave + 1}`, '#ffd76d');
+    this.hud.showTurnBanner(`Deployment ${nextWave + 1}`, '#ffbb30');
 
     this.time.delayedCall(1200, () => {
       this.wave = nextWave;
@@ -1030,7 +1030,7 @@ export default class GameScene extends Phaser.Scene {
     if (this.checkWaveClear()) return;
 
     this.phase = 'animating';
-    this.hud.showTurnBanner('Enemy turn', '#ff6f7a');
+    this.hud.showTurnBanner('Enemy cycle', '#ff4466');
 
     const alive = this.enemies.filter(enemy => enemy.isAlive());
     let index = 0;
